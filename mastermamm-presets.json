@@ -1073,5 +1073,50 @@
         "filterValues": []
       }
     }
+  },
+  {
+    "name": "Average Simpan",
+    "mapping": {
+      "report daily average simpanan harian – regional office": {
+        "role": "ignore",
+        "filterValues": []
+      },
+      "kolom_2": {
+        "role": "ignore",
+        "filterValues": []
+      },
+      "kolom_3": {
+        "role": "ignore",
+        "filterValues": []
+      },
+      "kolom_4": {
+        "role": "ignore",
+        "filterValues": []
+      },
+      "kolom_5": {
+        "role": "ignore",
+        "filterValues": []
+      },
+      "kolom_6": {
+        "role": "ignore",
+        "filterValues": []
+      },
+      "kolom_7": {
+        "role": "ignore",
+        "filterValues": []
+      },
+      "kolom_8": {
+        "role": "saldo",
+        "filterValues": []
+      },
+      "kolom_9": {
+        "role": "ignore",
+        "filterValues": []
+      },
+      "kolom_10": {
+        "role": "saldo",
+        "filterValues": []
+      }
+    }
   }
 ]
